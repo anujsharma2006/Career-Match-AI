@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: career-match-ai-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AIC_SESSION_SECRET
+        generateValue: true
+      - key: SQLITE_DB_PATH
+        value: ./data/aic.sqlite
+      - key: UPLOADS_DIR
+        value: ./data/uploads
+      - key: FRONTEND_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
