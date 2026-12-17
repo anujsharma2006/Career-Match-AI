@@ -235,7 +235,7 @@ export function AuthScreen({
                       required
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      placeholder="e.g., Ananya Deshmukh"
+                      placeholder="e.g., Anuj Sharma"
                       className="w-full px-3.5 py-2.5 rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-secondary)] text-[13.5px] text-[var(--text-primary)] focus:outline-none focus:border-[#3B82F6] transition-colors"
                     />
                   </div>
